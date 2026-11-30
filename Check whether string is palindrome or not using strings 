@@ -23,6 +23,6 @@ printf("%s is a palindrome");
 }
 else
 {
-printf("%s is not a palindrome");
+ printf("%s is not a palindrome");
 }
 }
