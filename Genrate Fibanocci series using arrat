@@ -1,5 +1,5 @@
 #include <stdio.h>
-void main()
+int main()
 {
  int a[100], n, i;
  printf("Enter the number of terms: ");
@@ -15,4 +15,5 @@ void main()
  {
   printf("%d ", a[i]);
  }
+return 0;
 }
