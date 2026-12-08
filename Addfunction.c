@@ -2,7 +2,7 @@
 int add(int A,int B);
 int main()
 {
-  int A,B,C;
+int A,B,C;
 printf("Enter value of A,B:\n");
 scanf("%d%d",&A,&B);
 C=add(A,B);
