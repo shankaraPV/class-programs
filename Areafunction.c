@@ -11,7 +11,7 @@ int main()
 }
 float area(float r)
 {
-  float x;
+ float x;
   x = 3.14159 * r * r; 
   return x;
 }
