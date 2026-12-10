@@ -10,7 +10,7 @@ printf("Addition=%d\n",C);
 }
 int add(int A,int B)
 {
- int C;
+int C;
 C=A+B;
 return C;
 }
