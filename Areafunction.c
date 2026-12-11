@@ -2,7 +2,7 @@
 float area(float r);
 int main()
 {
-   float r, x; 
+ float r, x; 
    printf("Enter the radius:\n");
    scanf("%f", &r); 
    x = area(r);
