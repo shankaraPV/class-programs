@@ -30,4 +30,5 @@ sd=sqrt(var);
 printf("Total sum of Closing price=%0.2f\n",sum);
 printf("Average closing price=%0.2f\n",mean);
 printf("Standard deviation=%0.2f\n",sd);
+return 0;
 }
