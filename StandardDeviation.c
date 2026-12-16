@@ -1,6 +1,6 @@
 #include<stdio.h>
 #include<math.h>
-void main()
+int main()
 {
 float a[50],sum=0,sumvar=0,mean,var,sd;
 float *ptr;
