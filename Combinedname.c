@@ -1,6 +1,6 @@
 #include<stdio.h>
 #include<string.h>
-void main()
+int main()
 {
 char fname[20],initial[20],name[20];
 int i=0,j=0,len,limit;
@@ -42,4 +42,5 @@ else
 {
 printf("Name does not fit on the wristband");
 }
+return 0;
 }
