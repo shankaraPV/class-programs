@@ -11,7 +11,7 @@ int main()
     {
        for(j=0; j<col; j++)
         {
-            scanf("%d", &a[i][j]);
+           scanf("%d", &a[i][j]);
          }
      }
     printf("Enter second matrix:\n");
