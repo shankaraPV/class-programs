@@ -6,7 +6,7 @@ char name[50][50],temp[50];
 int n,i,j;
 printf("Enter the number of students:");
 scanf("%d",&n);
-printf("Enter Student name:");
+printf("Enter Student name :");
 for(i=0;i<n;i++)
 {
 scanf("%s",name[i]);
