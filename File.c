@@ -1,5 +1,5 @@
 #include<stdio.h>
-void main()
+int main()
 {
 FILE *fp1,*fp2;
 char source[50],target[50];
@@ -28,4 +28,5 @@ fputc(ch,fp2);
 printf("File Copied Successfully\n");
 fclose(fp1);
 fclose(fp2);
+return 0;
 }
