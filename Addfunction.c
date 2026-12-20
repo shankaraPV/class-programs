@@ -8,6 +8,7 @@ scanf("%d%d",&A,&B);
 C=add(A,B);
 printf("Addition=%d\n",C);
 }
+
 int add(int A,int B)
 {
 int C;
