@@ -1,6 +1,6 @@
 #include<stdio.h>
 #include<string.h>
-void main()
+int main()
 {
 char str1[30],str2[30];
 int i,j,len,x;
@@ -23,5 +23,6 @@ printf("String is palindrome\n");
 else
 {
 printf("String is not palindrome\n");
+return 0;
 }
 }
