@@ -7,7 +7,7 @@ char empname[20];
 int age;
 float emp_sal;
 };
-void main()
+int main()
 {
 struct employee emp[20];
 int n,i;
@@ -29,5 +29,6 @@ printf("\nEmp_NO\t Emp_Name\t EMP_AGE\t\t Emp_Salary\n");
 for(i=0;i<n;i++)
 {
 printf("%d\t%s\t%d\t%f\n",emp[i].emp_no,emp[i].empname,emp[i].age,emp[i].emp_sal);
+return 0;
 }
 }
